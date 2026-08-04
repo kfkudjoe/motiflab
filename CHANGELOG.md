@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 — motiflab-mvp3
+
+- B3 behavioral demo wave (card-gate): chain-of-responsibility · command · interpreter · iterator · mediator · memento · observer · state · strategy · template-method · visitor  
+- Registry **23** smoke:true demos (B1×5 + B2×7 + B3×11) · full GoF-23 teaching set  
+- Features `014`–`024` immortal · pin `OK: motiflab-mvp3`
+
 ## 0.2.0 — motiflab-mvp2
 
 - B2 structural demo wave (card-gate): adapter · bridge · composite · decorator · facade · flyweight · proxy  
