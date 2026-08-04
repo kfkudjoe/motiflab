@@ -27,9 +27,34 @@ A `demos/<pattern-slug>/` package may land only when the matching KB catalog **p
 - No `*.pdf` · no book code paste  
 - No absolute machine-home paths in committed docs/code
 - Registry YAML stays thin (ids + one-line intent)  
+- Dual-write product → private teaching KB **forbidden**
+- Product brand is **motiflab** only · no prior-program brands
+
+## Public-release hygiene (E7b)
+
+Thin law: **PREP scrub → GO private → push → GO public** · never public-first ·
+separate human GOs per hop when not explicitly collapsed.
+
+| Rule |
+|------|
+| No host absolute paths (`/home/…`) in docs or code comments shipped to remote |
+| No private KB paths in public-facing docs |
+| No book PDFs · no REF curriculum dumps · no solution manuals |
+| LICENSE MIT present |
+| Smoke pin green before any remote push |
+| KB dual-plane teaching SoT stays **private** · **product only** may be public |
+
+| Hop | Meaning |
+|-----|---------|
+| PREP | Scrub green · pin green · LICENSE · no PDF · no host paths |
+| Private | Create private remote · push `main` + tags + retain `feature/*` |
+| Public | Visibility flip only after private · separate GO |
+
+**Remote (after E7b):** `https://github.com/kfkudjoe/motiflab`
 
 ## Smoke
 
 ```bash
 ./scripts/smoke.sh
+# floor pin: OK: motiflab-mvp3
 ```
