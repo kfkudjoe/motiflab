@@ -8,3 +8,4 @@ dist/
 build/
 *.local
 .DS_Store
+*.pdf
