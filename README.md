@@ -8,8 +8,8 @@ This is a **demo monorepo**, not a pattern encyclopedia. Teaching catalog cards 
 
 | Item | Value |
 |------|--------|
-| Pin | `OK: motiflab-mvp1` |
-| Pattern demos | **5** B1 creational (card-gate) |
+| Pin | `OK: motiflab-mvp2` |
+| Pattern demos | **12** (B1 creational ×5 + B2 structural ×7) |
 | Stack | Python 3.11+ · pytest · Docker per demo |
 
 ## Quick start

@@ -82,10 +82,6 @@ if [[ "${#SMOKE_DEMOS[@]}" -gt 0 ]]; then
 fi
 
 VER=$(python3 -c "from motiflab import __version__; print(__version__)")
-if [[ "$VER" == "0.1.0" ]]; then
-  echo "OK: motiflab-mvp1"
-elif [[ "$VER" == "0.0.0" ]]; then
-  echo "OK: motiflab-mvp0"
-else
-  echo "OK: motiflab-mvp${VER%%.*}"
-fi
+# Ladder: 0.N.0 → OK: motiflab-mvpN (mvp0 chassis · mvp1 B1 · mvp2 B2 · …)
+IFS=. read -r _maj _min _pat <<< "${VER}"
+echo "OK: motiflab-mvp${_min}"

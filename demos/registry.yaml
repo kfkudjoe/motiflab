@@ -28,3 +28,38 @@ demos:
     band: B1
     intent: "process-wide unique bus + when-not inject alternative"
     smoke: true
+  adapter:
+    cat_ood: cat-ood-b2-adapter
+    band: B2
+    intent: "wrap foreign interface to client-expected shape"
+    smoke: true
+  bridge:
+    cat_ood: cat-ood-b2-bridge
+    band: B2
+    intent: "split abstraction from implementor to vary independently"
+    smoke: true
+  composite:
+    cat_ood: cat-ood-b2-composite
+    band: B2
+    intent: "uniform part-whole tree operations"
+    smoke: true
+  decorator:
+    cat_ood: cat-ood-b2-decorator
+    band: B2
+    intent: "stackable responsibility wraps without subclass explosion"
+    smoke: true
+  facade:
+    cat_ood: cat-ood-b2-facade
+    band: B2
+    intent: "one door into a subsystem / orchestrator surface"
+    smoke: true
+  flyweight:
+    cat_ood: cat-ood-b2-flyweight
+    band: B2
+    intent: "share intrinsic state; keep extrinsic on clients"
+    smoke: true
+  proxy:
+    cat_ood: cat-ood-b2-proxy
+    band: B2
+    intent: "control access or lifecycle of a subject"
+    smoke: true
