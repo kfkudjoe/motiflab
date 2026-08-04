@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "motiflab"
-version = "0.0.0"
-description = "Small dockerized design-pattern demos — monorepo chassis (not a pattern encyclopedia)"
+version = "0.1.0"
+description = "Small dockerized design-pattern demos — monorepo (not a pattern encyclopedia)"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.11"

@@ -2,4 +2,29 @@
 # Filesystem under demos/<id>/ is discovery SoT; this file adds cat_ood pointers.
 # Demos land only when matching KB primary card is ACCEPTED (card-gate B).
 version: 1
-demos: {}
+demos:
+  factory-method:
+    cat_ood: cat-ood-b1-factory-method
+    band: B1
+    intent: "subclass/hook chooses product inside creator lifecycle"
+    smoke: true
+  abstract-factory:
+    cat_ood: cat-ood-b1-abstract-factory
+    band: B1
+    intent: "coherent product family kit without naming concretes"
+    smoke: true
+  builder:
+    cat_ood: cat-ood-b1-builder
+    band: B1
+    intent: "stepwise construction of complex plan vs telescoping ctor"
+    smoke: true
+  prototype:
+    cat_ood: cat-ood-b1-prototype
+    band: B1
+    intent: "clone configured exemplar instead of full bootstrap"
+    smoke: true
+  singleton:
+    cat_ood: cat-ood-b1-singleton
+    band: B1
+    intent: "process-wide unique bus + when-not inject alternative"
+    smoke: true

@@ -8,9 +8,9 @@ This is a **demo monorepo**, not a pattern encyclopedia. Teaching catalog cards 
 
 | Item | Value |
 |------|--------|
-| Pin | `OK: motiflab-mvp0` (chassis) |
-| Pattern demos | **none yet** (card-gate) |
-| Stack | Python 3.11+ · pytest · Docker per demo (when demos land) |
+| Pin | `OK: motiflab-mvp1` |
+| Pattern demos | **5** B1 creational (card-gate) |
+| Stack | Python 3.11+ · pytest · Docker per demo |
 
 ## Quick start
 
