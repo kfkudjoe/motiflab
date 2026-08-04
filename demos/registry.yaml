@@ -63,3 +63,58 @@ demos:
     band: B2
     intent: "control access or lifecycle of a subject"
     smoke: true
+  chain-of-responsibility:
+    cat_ood: cat-ood-b3-chain-of-responsibility
+    band: B3
+    intent: "pass request along handler chain until one handles"
+    smoke: true
+  command:
+    cat_ood: cat-ood-b3-command
+    band: B3
+    intent: "encapsulate request as object · undo/queue/macro"
+    smoke: true
+  interpreter:
+    cat_ood: cat-ood-b3-interpreter
+    band: B3
+    intent: "evaluate sentences of a tiny language / AST"
+    smoke: true
+  iterator:
+    cat_ood: cat-ood-b3-iterator
+    band: B3
+    intent: "access aggregate elements without exposing structure"
+    smoke: true
+  mediator:
+    cat_ood: cat-ood-b3-mediator
+    band: B3
+    intent: "centralize colleague interaction · reduce mesh"
+    smoke: true
+  memento:
+    cat_ood: cat-ood-b3-memento
+    band: B3
+    intent: "capture/restore internal state without violating encapsulation"
+    smoke: true
+  observer:
+    cat_ood: cat-ood-b3-observer
+    band: B3
+    intent: "notify dependents of subject state changes"
+    smoke: true
+  state:
+    cat_ood: cat-ood-b3-state
+    band: B3
+    intent: "alter behavior when object lifecycle mode changes"
+    smoke: true
+  strategy:
+    cat_ood: cat-ood-b3-strategy
+    band: B3
+    intent: "swap algorithm family at runtime via composition"
+    smoke: true
+  template-method:
+    cat_ood: cat-ood-b3-template-method
+    band: B3
+    intent: "skeleton algorithm with overridable steps"
+    smoke: true
+  visitor:
+    cat_ood: cat-ood-b3-visitor
+    band: B3
+    intent: "add operations over object structure without changing elements"
+    smoke: true
