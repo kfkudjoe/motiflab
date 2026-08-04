@@ -1,0 +1,5 @@
+# Thin metadata only — no pattern encyclopedia.
+# Filesystem under demos/<id>/ is discovery SoT; this file adds cat_ood pointers.
+# Demos land only when matching KB primary card is ACCEPTED (card-gate B).
+version: 1
+demos: {}
